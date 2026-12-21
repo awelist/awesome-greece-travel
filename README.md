@@ -57,6 +57,7 @@ Navigating island ferry networks, catamarans, domestic air routes, and mainland 
 
 - [Santorini Tourism Portal](https://www.santorini.gr/) - Official visitor guide for caldera viewpoints, Oia sunsets, and volcanic beaches.
 - [Naxos & Lesser Cyclades Guide](https://www.naxos.gr/) - Regional portal for mountain villages, ancient ruins, and long sandy coastlines.
+- [Routey Tours](https://routeyapp.com/) - Self-guided walking and driving tours of Paros with GPS navigation, local history and puzzles at each stop. iOS and Android app, tours are bought in the app.
 
 ### The Ionian Islands (Corfu, Lefkada, Kefalonia)
 
